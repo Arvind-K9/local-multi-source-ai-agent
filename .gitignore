@@ -1,0 +1,36 @@
+﻿# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local launch scripts with machine-specific paths
+scripts/*.bat
+scripts/*.ps1
+
+# Private / third-party data & generated stores
+data/pdfs/*
+!data/pdfs/.gitkeep
+
+data/spreadsheets/*
+!data/spreadsheets/.gitkeep
+
+data/sql/*
+!data/sql/.gitkeep
+
+storage/chroma_db/*
+!storage/chroma_db/.gitkeep
+
+# Local model weights, logs & IDE files
+*.gguf
+*.bin
+*.log
+.vscode/
+.idea/
+Thumbs.db
