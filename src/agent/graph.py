@@ -7,7 +7,7 @@ from src.agent.prompts import SYSTEM_PROMPT
 from src.tools.pdf_rag_tool import search_pdfs
 from src.tools.spreadsheet_tool import inspect_spreadsheet, query_spreadsheet
 from src.tools.sql_tool import get_sql_schema, run_sql_query
-from src.tools.web_tool import web_search, scrape_webpage
+
 
 def build_agent():
     llm = ChatOpenAI(
@@ -25,8 +25,7 @@ def build_agent():
         query_spreadsheet,
         get_sql_schema,
         run_sql_query,
-        web_search,
-        scrape_webpage
+
     ]
 
     memory = MemorySaver()
